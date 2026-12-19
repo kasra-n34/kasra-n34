@@ -15,6 +15,10 @@ Final-year Computer Engineering student at McMaster University (graduating **Apr
 - **Software/Firmware Engineer Co-op, KROP** (May to Aug 2023): a Python and LangChain pipeline that summarizes agronomic research, plus embedded firmware prototypes for an aeroponic growth system.
 - **Founder & Lead Developer, Focus** (2024): led a team of 3 building an iOS habit tracker in Swift with a Firebase backend; targeted push notifications improved 30-day retention by 15% across 100+ TestFlight users.
 
+**SENS prototype demo:** as the board tilts away from the calibrated posture, the deviation readings climb past the threshold and the haptic driver fires, with a cooldown to stop repeat alerts (ESP32, BLE between two IMU nodes, DA7280 haptic driver). Source code is private; happy to walk through it.
+
+<img src="assets/sens_demo.gif" width="300" alt="SENS posture wearable prototype: deviation readings rising until a haptic alert fires">
+
 ---
 
 ### Recent projects
